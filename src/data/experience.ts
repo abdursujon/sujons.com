@@ -2,6 +2,20 @@ import type { ExperienceEntry } from '../types/experience'
 
 export const experienceEntries: ExperienceEntry[] = [
   {
+    slug: 'tell-my-truth-cic',
+    organisation: 'Tell My Truth and Shame the Devil CIC',
+    role: 'AI Internal Trainer (Volunteer)',
+    location: 'Remote',
+    period: 'Dec 2026 - Present',
+    details: [
+      'Founding member of the Digital Infrastructure Team, which is building a survivors’ story platform and Eternal Quest, a faith-based online learning membership.',
+      'Building a Claude-based AI agent for the training role, working with the Chief of Technology Architecture and the AI Solutions team.',
+      'Designing AI training, prompting workshops and onboarding guides for staff.',
+      'Creating role-specific AI training pathways and a quarterly learning programme.',
+      'Teaching responsible AI use, covering privacy, accuracy, bias and safeguarding.',
+    ],
+  },
+  {
     slug: 'company-one',
     organisation: 'University of Salford HackCamp',
     role: 'Scrum Master and Software Developer',
