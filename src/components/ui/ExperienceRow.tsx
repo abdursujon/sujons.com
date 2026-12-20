@@ -11,7 +11,7 @@ export function ExperienceRow({
   href,
   details,
 }: ExperienceEntry) {
-  const [areDetailsVisible, setAreDetailsVisible] = useState(false)
+  const [areDetailsVisible, setAreDetailsVisible] = useState(true)
   const detailsRegionId = useId()
   const detailItems = details ?? []
 

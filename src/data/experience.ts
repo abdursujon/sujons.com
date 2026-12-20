@@ -7,6 +7,8 @@ export const experienceEntries: ExperienceEntry[] = [
     role: 'AI Internal Trainer (Volunteer)',
     location: 'Remote',
     period: 'Dec 2026 - Present',
+    logoUrl: 'https://www.google.com/s2/favicons?domain=tellshame.com&sz=128',
+    href: 'https://www.tellshame.com/',
     details: [
       'Founding member of the Digital Infrastructure Team, which is building a survivors’ story platform and Eternal Quest, a faith-based online learning membership.',
       'Building a Claude-based AI agent for the training role, working with the Chief of Technology Architecture and the AI Solutions team.',

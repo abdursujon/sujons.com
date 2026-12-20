@@ -5,7 +5,7 @@ import { contactDestinations } from './socialLinks'
 export const projects: Project[] = [
   {
     slug: 'SITS',
-    imageUrl: '/projects/SITS.jpg',
+    imageUrl: '/projects/SITS/sits.png',
     title: 'Smart Inventory Tracking System (Final Year Research Project)',
     period: 'Sept 2026 - Present',
     tools: ["Python", "PyTorch", "OpenCLIP", "ONNX Runtime", "OpenCV", "C++ (Arduino)", "ESP32-CAM", "Flask", "SQLite", "Telegram Bot API", "Docker"],
@@ -20,7 +20,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'Find A Placement',
-    imageUrl: '/projects/Find_A_Placement.png',
+    imageUrl: '/projects/find-a-placement/find-a-placement.png',
     title: 'Find A Placement (for BCS Manchester), University of Salford HackCamp',
     period: 'Dec 2025 - Jan 2026',
     tools:["JavaScript", "PHP", "SQLite", "MVC", "SCRUM"],
@@ -35,10 +35,10 @@ export const projects: Project[] = [
   },
   {
     slug: 'Analytics Engine',
-    imageUrl: '/projects/Analytics_Engine.png',
+    imageUrl: '/projects/analytics-engine/analytics-engine.png',
     title: 'Analytics Engine',
     period: 'Dec 2025 - Present',
-    tools: ["Java", "Spring Boot", "AWS EC2", "JUnit 5", "MockMvc",  "JPA", "H2", "Gradle", "Docker", "React", "TypeScript"],
+    tools: ["Java", "Spring Boot", "AWS EC2", "JUnit 5", "Mockito",  "JPA", "H2", "Gradle", "Docker", "React", "TypeScript"],
     description: 'A data-profiling REST API built with Spring Boot, designed as a building block that could sit inside a larger data pipeline. Upload a CSV, JSON, NDJSON or Parquet file and it infers column types, counts nulls and unique values, and calculates min, max, mean, median, standard deviation and percentiles from p25 to p99. Each analysis is stored so it can be retrieved, downloaded as JSON or deleted through the API, and repeat uploads are detected with SHA-256 content hashing and served straight from cache. The API is documented with Swagger/OpenAPI, monitored with Spring Actuator, covered by unit and integration tests, and deployed on AWS EC2 with a React and TypeScript web UI on top. This allows users to use the API directly on the website and through the terminal.',
     links: [
       { label: 'View Code On Github', href: 'https://github.com/abdursujon/analytics-engine.git', IconComponent: GithubLogoIcon },
@@ -47,6 +47,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'Mango Tree',
+    imageUrl: '/projects/mango-tree/mango-tree.png',
     title: 'Mango-Tree (CLI Task Manager)',
     period: 'Oct 2026 - Present',
     tools: ["Python", "Typer", "Rich", "SQLite", "pipx", "Hatchling"],
@@ -58,10 +59,10 @@ export const projects: Project[] = [
   },
   {
     slug: 'PetWatch',
-    imageUrl: '/projects/PetWatch.png',
+    imageUrl: '/projects/petwatch/petwatch.jpg',
     title: 'PetWatch: Community Lost-Pet Tracker',
     period: 'Nov 2025 - Sept 2026',
-    tools: ["PHP", "MariaDB", "JavaScript (ES6 Modules)", "Bootstrap 5", "Leaflet", "OpenStreetMap", "Nominatim API", "MVC"],
+    tools: ["PHP", "MariaDB", "JavaScript", "Bootstrap 5", "Leaflet", "OpenStreetMap", "MVC"],
     description: 'A community web application that helps owners find lost pets through crowd-sourced sighting reports on an interactive map. Owners create, update and delete lost-pet records, and signed-in users report a sighting by clicking the map or using device geolocation, with the street address resolved through Nominatim reverse geocoding and cached on disk to stay within its rate limits. Sightings are plotted with Leaflet marker clustering, and a debounced live search with paginated infinite scroll, species filters and sorting keeps the map and list in sync. Built with plain PHP in an MVC structure, PDO prepared statements, session authentication with login rate limiting, role-based navigation and per-session tokens on every AJAX endpoint.',
     links: [
       { label: 'View Code On Github', href: 'https://github.com/abdursujon/petwatch.git', IconComponent: GithubLogoIcon },
@@ -70,10 +71,10 @@ export const projects: Project[] = [
   },
   {
     slug: 'Binary Warrior',
-    imageUrl: '/projects/Binary_Warrior.png',
+    imageUrl: '/projects/binary-warrior/binary-warrior.jpg',
     title: 'Binary Warrior (Android Game)',
     period: 'Dec 2026 - Present',
-    tools: ["Kotlin", "Android Views (XML)", "Navigation Component", "View Binding", "ViewModel", "LiveData", "RecyclerView", "SurfaceView", "Accelerometer", "MVVM"],
+    tools: ["Kotlin", "Accelerometer", "MVVM"],
     description: 'An educational Android game written in Kotlin that teaches secondary school students the physics topic of electricity. A school has lost power and monsters have broken its electrical components, so each enemy is an AQA GCSE circuit symbol drawn in 0s and 1s, and the player fires 1s to repair the broken bits. Taking a hit pauses the game and asks an electricity quiz question with four options, and only a wrong answer costs a heart. The player moves by touch or by tilting the phone with the accelerometer, and can draw a custom enemy or character that is converted into a 0s-and-1s shape and added to the game. The app uses MVVM with a single activity, a navigation graph across multiple fragments, view binding, RecyclerView lists built on ListAdapter with DiffUtil, a game loop on a SurfaceView thread and saved player progress across 4 levels.',
     links: [
       {
@@ -85,7 +86,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'Zorp The Solar Alien',
-    imageUrl: '/projects/Zorp_The_Solar_Alien.png',
+    imageUrl: '/projects/zorp-the-solar-alien/zorp-the-solar-alien.jpg',
     title: 'Zorp The Solar Alien',
     period: 'Mar 2026 - Present',
     tools: ["Java", "JavaFX", "Maven", "GitHub Actions", "MVC", "Factory Pattern", "Singleton Pattern"],
@@ -97,7 +98,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'Sujons.com',
-    imageUrl: '/projects/project7.png',
+    imageUrl: '/projects/sujons-com/sujons-com.png',
     title: 'Template for This Website',
     period: 'Sept 2026 - Present',
     tools: ["React", "TypeScript", "Vite", "Tailwind CSS", "Netlify", "GitHub GraphQL API", "Phosphor Icons", "oxlint"],
